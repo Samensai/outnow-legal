@@ -138,7 +138,10 @@ Vous pouvez également adresser une réclamation à la **CNIL** : [www.cnil.fr](
 
 Vous pouvez demander la suppression de votre compte et de l'ensemble de vos données en envoyant un e-mail à [sam22072003@gmail.com](mailto:sam22072003@gmail.com) avec l'objet **« Suppression de compte OutNow »**.
 
-La suppression est accessible directement dans l'app : **Profil → Supprimer mon compte**. La suppression est immédiate et définitive : elle efface votre compte, vos avis, vos likes, vos groupes, vos messages, vos relations d'amitié et votre historique d'activité.
+La suppression est accessible directement dans l'app : **Profil → Supprimer mon compte**. La suppression est immédiate et définitive :
+
+- Votre profil, vos avis, vos likes, vos messages, vos relations d'amitié et votre historique d'activité sont définitivement effacés.
+- Pour les groupes dont vous êtes créateur : la propriété est automatiquement transférée au membre le plus ancien du groupe. Si vous en étiez le seul membre, le groupe est supprimé.
 
 ---
 
