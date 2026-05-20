@@ -1,6 +1,6 @@
 # Politique de confidentialité — OutNow
 
-**Dernière mise à jour : 20 mai 2026**
+**Dernière mise à jour : 21 mai 2026**
 
 ---
 
@@ -81,10 +81,8 @@ OutNow utilise les sous-traitants suivants :
 
 **Rôle :** Hébergement de la base de données, authentification, temps réel.  
 **Données transmises :** Données de compte, activité, groupes, avis, messages de chat, tokens push.  
-**Hébergement :** Région AWS à déterminer — [voir dashboard Supabase]. Les données peuvent être hébergées dans l'Union Européenne ou aux États-Unis selon la configuration du projet.  
+**Hébergement :** Région **eu-west-1 (Irlande, Union Européenne)** — vos données restent dans l'UE. Aucun transfert hors EEE pour ce sous-traitant.  
 **Confidentialité :** [Politique de confidentialité Supabase](https://supabase.com/privacy)
-
-> **Note :** Si vos données sont hébergées hors UE (États-Unis), le transfert repose sur les clauses contractuelles types (CCT) de la Commission Européenne, que Supabase s'engage à respecter.
 
 ### 4.2 OpenAgenda
 
@@ -140,7 +138,7 @@ Vous pouvez également adresser une réclamation à la **CNIL** : [www.cnil.fr](
 
 Vous pouvez demander la suppression de votre compte et de l'ensemble de vos données en envoyant un e-mail à [sam22072003@gmail.com](mailto:sam22072003@gmail.com) avec l'objet **« Suppression de compte OutNow »**.
 
-> **Note :** Apple exige que les apps proposant la création de compte offrent également un mécanisme de suppression de compte directement dans l'app. Cette fonctionnalité sera disponible dans l'app avant la soumission sur l'App Store.
+La suppression est accessible directement dans l'app : **Profil → Supprimer mon compte**. La suppression est immédiate et définitive : elle efface votre compte, vos avis, vos likes, vos groupes, vos messages, vos relations d'amitié et votre historique d'activité.
 
 ---
 
